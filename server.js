@@ -116,7 +116,7 @@ async function getBestCineResolvedPair(type, id) {
   // 2. Se falhar (ex: no Render), consulta a ponte residencial via túnel
   try {
     const bridgeUrl = `${TUNNEL_URL}/api/bridge/bestcine/${type}/${id}`;
-    const bRes = await axios.get(bridgeUrl, { timeout: 4500 });
+    const bRes = await axios.get(bridgeUrl, { timeout: 10000 });
     if (bRes.data && (bRes.data.s1080 || bRes.data.s4k)) {
       return bRes.data;
     }
