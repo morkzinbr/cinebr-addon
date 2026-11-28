@@ -6,7 +6,7 @@ const https = require("https");
 
 const BESTCINE_TOKEN = "bc_c1f66386eb023e0bc0a6d314";
 const ALLDEBRID_API_KEY = "LNSKQ7ZKAY45M6GRTFHK";
-const TUNNEL_URL = "https://medicare-mart-corrections-contains.trycloudflare.com";
+const TUNNEL_URL = "https://sound-went-wheels-memorabilia.trycloudflare.com";
 
 const app = express();
 
